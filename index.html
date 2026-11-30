@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111126" />
+    <title>Nova — Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <div class="ambient ambient-one" aria-hidden="true"></div>
+      <div class="ambient ambient-two" aria-hidden="true"></div>
+
+      <section class="calculator" aria-label="Calculator">
+        <header class="topbar">
+          <a class="brand" href="#" aria-label="Nova calculator home">
+            <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+            <span>nova<span class="brand-dot">.</span></span>
+          </a>
+          <span class="mode"><span class="mode-indicator"></span> STANDARD</span>
+        </header>
+
+        <div class="screen" aria-live="polite" aria-atomic="true">
+          <div class="expression" id="expression"></div>
+          <div class="display" id="display">0</div>
+          <div class="screen-caption">YOUR RESULT</div>
+        </div>
+
+        <div class="keypad" aria-label="Calculator keys">
+          <button class="key key-utility" data-action="clear" aria-label="Clear all">AC</button>
+          <button class="key key-utility" data-action="sign" aria-label="Toggle sign">+/−</button>
+          <button class="key key-utility" data-action="percent" aria-label="Percent">%</button>
+          <button class="key key-operator" data-operator="÷" aria-label="Divide">÷</button>
+
+          <button class="key" data-digit="7">7</button>
+          <button class="key" data-digit="8">8</button>
+          <button class="key" data-digit="9">9</button>
+          <button class="key key-operator" data-operator="×" aria-label="Multiply">×</button>
+
+          <button class="key" data-digit="4">4</button>
+          <button class="key" data-digit="5">5</button>
+          <button class="key" data-digit="6">6</button>
+          <button class="key key-operator" data-operator="−" aria-label="Subtract">−</button>
+
+          <button class="key" data-digit="1">1</button>
+          <button class="key" data-digit="2">2</button>
+          <button class="key" data-digit="3">3</button>
+          <button class="key key-operator" data-operator="+" aria-label="Add">+</button>
+
+          <button class="key key-delete" data-action="delete" aria-label="Delete last digit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H20a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H9l-7-7 7-7Z" /><path d="m12 9 6 6m0-6-6 6" /></svg>
+          </button>
+          <button class="key" data-digit="0">0</button>
+          <button class="key" data-action="decimal" aria-label="Decimal point">.</button>
+          <button class="key key-equals" data-action="equals" aria-label="Equals">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14" /></svg>
+          </button>
+        </div>
+
+        <footer class="footer">
+          <span>MADE FOR THE MOMENT</span>
+          <span class="keyboard-hint"><kbd>↵</kbd> to calculate</span>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
